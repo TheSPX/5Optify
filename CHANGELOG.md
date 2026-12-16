@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- README art redrawn in PS1 style (dithered menu windows, bitmap font, stepped animation).
+
 ## 1.0.0
 
 - Initial repository: `SKILL.md` (fivem-optimization), `AGENTS.md`.

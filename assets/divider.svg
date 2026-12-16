@@ -1,12 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="40" viewBox="0 0 1000 40" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0d12"/><stop offset="1" stop-color="#151922"/></linearGradient><linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7a1a"/><stop offset="1" stop-color="#2ee6c8"/></linearGradient></defs>
-<style>
-.d{animation:mv 4s ease-in-out infinite}
-@keyframes mv{0%,100%{transform:translateX(-300px)}50%{transform:translateX(300px)}}
-</style>
-
-<line x1="40" y1="20" x2="960" y2="20" stroke="#262c3a" stroke-width="2"/>
-<g class="d"><rect x="440" y="18" width="120" height="4" rx="2" fill="url(#ac)"/></g>
-<circle cx="500" cy="20" r="5" fill="#0b0d12" stroke="#ff7a1a" stroke-width="2"/>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="24" viewBox="0 0 320 8" shape-rendering="crispEdges">
+<title>divider</title>
+<defs><pattern id="d1a248005051a" width="2" height="2" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#1a2480"/><rect width="1" height="1" fill="#05051a"/><rect x="1" y="1" width="1" height="1" fill="#05051a"/></pattern><pattern id="scan" width="1" height="2" patternUnits="userSpaceOnUse"><rect y="1" width="1" height="1" fill="#000" opacity=".18"/></pattern></defs>
+<style>svg{shape-rendering:crispEdges}.blink{animation:bl 1s steps(1,end) infinite}@keyframes bl{0%{opacity:1}50%{opacity:0}}.mv{animation:mv 4s steps(31,end) infinite alternate}@keyframes mv{from{transform:translateX(0)}to{transform:translateX(310px)}}</style>
+<rect x="0" y="2" width="320" height="4" fill="url(#d1a248005051a)"/>
+<rect x="0" y="2" width="320" height="1" fill="#383c70"/><rect x="0" y="5" width="320" height="1" fill="#000"/>
+<g class="mv"><rect x="0" y="1" width="10" height="6" fill="#ff8a1f"/><rect x="0" y="1" width="10" height="2" fill="#ffd9a0"/></g>
+<rect width="320" height="8" fill="url(#scan)"/>
 </svg>

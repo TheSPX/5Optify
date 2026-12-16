@@ -35,7 +35,7 @@ readme = (ROOT / "README.md").read_text(encoding="utf-8")
 for target in re.findall(r'(?:src="|\]\()((?!https?:|#)[^")\s]+)', readme):
     check((ROOT / target).exists(), "README links to missing %s" % target)
 
-check("13 SECTIONS" in (ROOT / "assets" / "pillars.svg").read_text(encoding="utf-8"), "pillars.svg is out of date")
+check("13 sections" in (ROOT / "assets" / "pillars.svg").read_text(encoding="utf-8"), "pillars.svg is out of date")
 
 for svg in sorted((ROOT / "assets").glob("*.svg")):
     try:

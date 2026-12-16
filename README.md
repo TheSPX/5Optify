@@ -88,7 +88,7 @@ The suggested idle target for a lightweight script is 0.05 ms or less on a speci
     audit-and-benchmarks.md        test matrix, patterns, checklist, report format
     sources.md                     documentation links and evidence boundaries
   scripts/
-    build-readme-assets.py         generates assets/*.svg from SKILL.md
+    build-readme-assets.py         generates the PS1-style assets/*.svg
     install.py                     copies the skill into an agent skills folder
   tests/
     validate.py                    checks frontmatter, sections, links, SVGs
@@ -126,7 +126,7 @@ python scripts/build-readme-assets.py   # regenerate assets/*.svg
 python tests/validate.py                # run the checks
 ```
 
-The SVGs use CSS animation only (no JavaScript, no external fonts or images), so they animate inside GitHub README images.
+The README art is PS1 style: a 320-pixel-wide canvas scaled up, dithered blue menu windows, a built-in 5x7 bitmap font drawn as paths, and stepped (low frame rate) animation. It uses CSS animation only, with no JavaScript, no fonts and no external images, so it animates inside GitHub README images.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines and [CHANGELOG.md](CHANGELOG.md) for history.
 
