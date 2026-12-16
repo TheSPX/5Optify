@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="40" viewBox="0 0 1000 40" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0d12"/><stop offset="1" stop-color="#151922"/></linearGradient><linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7a1a"/><stop offset="1" stop-color="#2ee6c8"/></linearGradient></defs>
+<style>
+.d{animation:mv 4s ease-in-out infinite}
+@keyframes mv{0%,100%{transform:translateX(-300px)}50%{transform:translateX(300px)}}
+</style>
+
+<line x1="40" y1="20" x2="960" y2="20" stroke="#262c3a" stroke-width="2"/>
+<g class="d"><rect x="440" y="18" width="120" height="4" rx="2" fill="url(#ac)"/></g>
+<circle cx="500" cy="20" r="5" fill="#0b0d12" stroke="#ff7a1a" stroke-width="2"/>
+
+</svg>

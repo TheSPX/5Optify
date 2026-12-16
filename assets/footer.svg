@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="90" viewBox="0 0 1000 90" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0d12"/><stop offset="1" stop-color="#151922"/></linearGradient><linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7a1a"/><stop offset="1" stop-color="#2ee6c8"/></linearGradient></defs>
+<style>
+.w{animation:wv 3s linear infinite}
+@keyframes wv{from{transform:translateX(0)}to{transform:translateX(-200px)}}
+</style>
+
+<rect width="1000" height="90" rx="14" fill="url(#bg)"/>
+<clipPath id="fc"><rect x="20" y="40" width="960" height="40"/></clipPath>
+<g clip-path="url(#fc)"><polyline class="w" points="0,60 20,60 40,48 60,60 80,60 100,60 120,60 140,48 160,60 180,60 200,60 220,60 240,48 260,60 280,60 300,60 320,60 340,48 360,60 380,60 400,60 420,60 440,48 460,60 480,60 500,60 520,60 540,48 560,60 580,60 600,60 620,60 640,48 660,60 680,60 700,60 720,60 740,48 760,60 780,60 800,60 820,60 840,48 860,60 880,60 900,60 920,60 940,48 960,60 980,60 1000,60 1020,60 1040,48 1060,60 1080,60 1100,60 1120,60 1140,48 1160,60 1180,60 1200,60" fill="none" stroke="#2ee6c8" stroke-width="2" opacity=".8"/></g>
+<text x="500.0" y="30" text-anchor="middle" font-size="15" fill="#e8ecf3" font-weight="700" letter-spacing="2">MEASURE FIRST. OPTIMIZE THE BOTTLENECK. PROVE IT.</text>
+
+</svg>
